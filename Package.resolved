@@ -1,13 +1,13 @@
 {
-  "originHash" : "8a7b4edd0f03a63f93f82d8782f88898c19e00780899d4a7d3b102e9ee2e293f",
+  "originHash" : "29921b369d0ad50ccd12aee7e411dd16ca94da884a78456981030d4d058c23ac",
   "pins" : [
     {
       "identity" : "argmax-oss-swift",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/argmaxinc/argmax-oss-swift.git",
       "state" : {
-        "revision" : "1bbc57cb7fe6410248a685b1c5a3c6d56adc2ed4",
-        "version" : "1.1.1"
+        "revision" : "a2e6e622cb6d26dda8df9f3182bd72575432e655",
+        "version" : "1.2.0"
       }
     },
     {
